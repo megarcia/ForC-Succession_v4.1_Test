@@ -1,1 +1,4 @@
 .DS_Store
+*.sln
+TestSim/files_to_help_compilation/obj/*
+TestSim/files_to_help_compilation/bin/*
