@@ -1,6 +1,6 @@
 ## ForC-Succession_v4.1_Test
 
-Test suite for use with Landis-II ForC-Succession v4.1 as modified by Matthew Garcia up to October 14, 2025.
+Test suite for use with Landis-II ForC-Succession v4.1 as modified by Matthew Garcia up to October 15, 2025.
 
 The test uses Landis-II v8 (Landis Core v3.0.1) with:
 - ForC-Succession Extension v4.1
